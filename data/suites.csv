@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","937","testConexion","Surefire suite","Fri May 08 21:38:12 UTC 2026","passed","Fri May 08 21:38:13 UTC 2026","LoginTest","Surefire test","LoginTest","testConexion"
